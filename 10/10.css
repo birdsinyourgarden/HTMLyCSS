@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.layout {
+    display: flex;
+    width: 100%;
+    max-width: 960px;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 200px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.sidebar-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    line-height: 1.8;
+}
+
+.sidebar-items li {
+    margin-bottom: 8px; 
+}

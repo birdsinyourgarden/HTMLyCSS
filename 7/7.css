@@ -1,0 +1,26 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 320px;
+}
+
+input {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #e6e9ef;
+}
+
+.submit {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 0;
+    background: #10b981;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background: #0f9c72;
+}

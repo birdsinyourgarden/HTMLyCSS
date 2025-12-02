@@ -1,0 +1,17 @@
+.center-wrap {
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box {
+    width: 180px;
+    height: 80px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #fff, #f8fafc);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #eef2f6;
+}

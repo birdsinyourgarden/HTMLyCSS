@@ -1,0 +1,23 @@
+.footer-demo {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  background-color: #f8f8f8; 
+}
+
+.footer-demo .col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-demo strong {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.muted-text {
+  color: var(--muted);
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 1.5;
+}

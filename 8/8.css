@@ -1,0 +1,25 @@
+.media {
+    display: flex;
+    gap: 12px;
+    align-items: center
+}
+
+.media img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+.section {
+    max-width: 380px;
+}
+
+.section h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.section p {
+    margin: 0.25rem 0 0;
+}

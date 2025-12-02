@@ -1,0 +1,42 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.thumb {
+  width: 100%;
+  padding-top: 66.66%;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.thumb:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.thumb1 {
+  background-image: url('');
+}
+
+.thumb2 {
+  background-image: url('');
+}
+
+.thumb3 {
+  background-image: url('');
+}
+
+.thumb4 {
+  background-image: url('');
+}
+
+.thumb5 {
+  background-image: url('');
+}
+
+.thumb6 {
+  background-image: url('');
+}
